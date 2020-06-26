@@ -1,3 +1,8 @@
+- 학번으로 만든 Database와 ProductTable
+
+![db](https://user-images.githubusercontent.com/52272332/85846725-38ff4700-b7e1-11ea-9313-a2944787cef5.jpg)
+
+
 ### # 1) Main URL: http://localhost:9090/api/v1/ 
 
 ![image](https://user-images.githubusercontent.com/52272332/84887799-40cc3680-b0d1-11ea-925b-f3bf5a200866.png)
